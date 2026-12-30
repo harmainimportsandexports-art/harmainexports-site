@@ -1,0 +1,32 @@
+{
+  "name": "Harmain Import & exports",
+  "short_name": "Harmain",
+  "description": "Global import and export trading catalogue, HS codes, and direct quotation requests from Harmain Import & exports, Bengaluru.",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a2037",
+  "theme_color": "#0a2037",
+  "lang": "en",
+  "categories": [
+    "business",
+    "shopping",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
